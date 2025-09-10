@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplicação 3 - Calculadora de Investimentos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Calculadora de Juros Compostos</h2>
+    <form action="investimento" method="POST">
+        <label for="valorInicial">Valor Inicial (R$):</label><br>
+        <input type="text" id="valorInicial" name="valorInicial" placeholder="Ex: 1000.00"><br><br>
+
+        <label for="aporteMensal">Aporte Mensal (R$):</label><br>
+        <input type="text" id="aporteMensal" name="aporteMensal" placeholder="Ex: 200.00"><br><br>
+
+        <label for="taxaJuros">Taxa de Juros Anual (%):</label><br>
+        <input type="text" id="taxaJuros" name="taxaJuros" placeholder="Ex: 8.5"><br><br>
+
+        <label for="periodoAnos">Período (em anos):</label><br>
+        <input type="text" id="periodoAnos" name="periodoAnos" placeholder="Ex: 10"><br><br>
+
+        <input type="submit" value="Calcular Rendimento">
+    </form>
+    <a href="index.html" class="back-link">Voltar</a>
+</div>
+</body>
+</html>
